@@ -14,17 +14,8 @@
 
 ###
 
-<div align="left">
-  <a href="www.linkedin.com/in/viktor-yordanov-05b824275" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="viktor.yordanov6803@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <a href="keegan6803" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  </a>
-</div>
+<h2 align="left"><img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/4c41f32c-1eef-446b-a3b3-0e298d2a53b5" /> @ www.linkedin.com/in/viktor-yordanov-05b824275
+
 
 ###
 
