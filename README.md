@@ -10,12 +10,17 @@
 
 ###
 
-<p align="left">Hi! My name is Viktor and I am passionate about frontend development and building engaging user experiences. With a sharp eye for design and a passion for clean efficient code, I specialize in creating seamless web applications and interactive interfaces. I thrive on making ideas a reality by combining creativity and technical expertise. Whether I'm creating responsive websites, optimizing performance, or researching the latest frontend technologies, I'm committed to providing high-quality solutions that exceed expectations.</p>
+<p align="left">Hi! My name is Viktor and I am passionate about frontend development and building engaging user experiences. With a sharp eye for design and a passion for clean efficient code, I specialize in creating seamless web applications and interactive interfaces, but I am also open to all sorts of positions and roles. I thrive on making ideas a reality by combining creativity and technical expertise. Whether I'm creating responsive websites, optimizing performance, or researching the latest frontend technologies, I'm committed to providing high-quality solutions that exceed expectations.</p>
 
 ###
 
-<h2 align="left"><img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/4c41f32c-1eef-446b-a3b3-0e298d2a53b5" /> @ www.linkedin.com/in/viktor-yordanov-05b824275
-
+<div align="center">
+  <a href="www.linkedin.com/in/viktor-yordanov-05b824275" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
+  </a>
+  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
+  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"  />
+</div>
 
 ###
 
