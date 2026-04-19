@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">Hi! My name is Viktor and I am passionate about frontend development and building engaging user experiences. With a sharp eye for design and a passion for clean efficient code, I specialize in creating seamless web applications and interactive interfaces, but I am also open to all sorts of positions and roles. I thrive on making ideas a reality by combining creativity and technical expertise. Whether I'm creating responsive websites, optimizing performance, or researching the latest frontend technologies, I'm committed to providing high-quality solutions that exceed expectations.</p>
+<p align="left">Hi! My name is Viktor and I am passionate about development and building engaging user experiences. With a sharp eye for design and a passion for clean efficient code, I specialize in creating seamless web applications and interactive interfaces, but I am also open to all sorts of positions and roles. I thrive on making ideas a reality by combining creativity and technical expertise. Whether I'm creating responsive websites, optimizing performance, or researching the latest frontend technologies, I'm committed to providing high-quality solutions that exceed expectations.</p>
 
 ###
 
